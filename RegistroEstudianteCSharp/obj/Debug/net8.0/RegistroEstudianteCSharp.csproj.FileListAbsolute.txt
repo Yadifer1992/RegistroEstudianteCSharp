@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\bin\Debug\net8.0\RegistroEstudianteCSharp.exe
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\bin\Debug\net8.0\RegistroEstudianteCSharp.deps.json
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\bin\Debug\net8.0\RegistroEstudianteCSharp.runtimeconfig.json
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\bin\Debug\net8.0\RegistroEstudianteCSharp.dll
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\bin\Debug\net8.0\RegistroEstudianteCSharp.pdb
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\RegistroEstudianteCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\RegistroEstudianteCSharp.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\RegistroEstudianteCSharp.AssemblyInfo.cs
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\RegistroEstudianteCSharp.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\RegistroEstudianteCSharp.dll
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\refint\RegistroEstudianteCSharp.dll
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\RegistroEstudianteCSharp.pdb
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\RegistroEstudianteCSharp.genruntimeconfig.cache
+C:\Users\USUARIO\Desktop\RESPALDO\RESPALDO DISCO D\UEA 2025-2026\ESTRUCTURA DE DATOS\SEMANA 3\RegistroEstudianteCSharp\obj\Debug\net8.0\ref\RegistroEstudianteCSharp.dll
